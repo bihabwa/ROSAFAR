@@ -1,0 +1,4 @@
+:root { --rosafar-green: #198754; --rosafar-soft: #eaf6ef; }
+body { min-height: 100vh; background: #f8faf9; }
+.welcome-panel { background: var(--rosafar-soft); border: 1px solid #d3eadb; }
+.welcome-panel li { margin: .65rem 0; }
